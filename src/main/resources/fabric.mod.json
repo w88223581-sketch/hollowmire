@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1, "id": "hollowmire", "version": "${version}",
+  "name": "Hollowmire: The Whispering Hollow",
+  "description": "Horror story mod: a ghost dimension, jumpscares, and a tragic boss.",
+  "authors": ["You"], "license": "MIT", "environment": "*",
+  "entrypoints": { "main": ["com.hollowmire.HollowMod"], "client": ["com.hollowmire.client.HollowClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
